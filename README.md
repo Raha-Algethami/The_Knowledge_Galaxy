@@ -1,5 +1,7 @@
 # The Knowledge Galaxy — powered by the Gemini Model
 
+This project was made by me and my teammate to participate in the hackathon Twaiq and Google hosted, you can view the certificate at Hackathon_twaiq_cer.pdf
+
 A real-time, physics-based classroom dashboard that takes a student's graded assignment and instantly turns it into a living star field, where students who share the same knowledge gap are pulled together into glowing "Concept Galaxies." This tool is designed to be reliable, scalable, and easy to read.
 
 With implemented Gemini-powered grading, classification, and content generation to automatically evaluate coursework, discover concept clusters, and route each student's star into the correct galaxy in real time.
