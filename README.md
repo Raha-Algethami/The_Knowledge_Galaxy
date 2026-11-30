@@ -77,7 +77,6 @@ The_Knowloadge_Galaxy
 
 ## Author
 
-**Raha Algethami**<br>
+**Raha Al-Gethami**<br>
 Computer Engineering Student<br>
-Taif University<br>
 Saudi Arabia
